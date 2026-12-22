@@ -1,0 +1,5 @@
+<Project>
+  <Target Name="ValidateBuildConfiguration" BeforeTargets="Build">
+    <Message Importance="High" Text="Using directory-level build configuration." />
+  </Target>
+</Project>
